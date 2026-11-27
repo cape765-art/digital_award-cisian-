@@ -1,0 +1,8 @@
+{
+  "name": "宜蘭縣員山鄉七賢國民小學榮譽事蹟數位典藏館",
+  "description": "宜蘭縣員山鄉七賢國民小學歷年獎盃、獎牌照片與賽事統計試算表之數位典藏管理與展覽系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
